@@ -267,17 +267,18 @@ flowchart LR
 <!-- START_SECTION:stats -->
 | Metric | Value |
 | :--- | :--- |
-| Public Repositories | **6** |
+| Public Repositories | **7** |
 | Total Stars Earned | **0** |
 | Followers | **0** |
 | Top Languages | HCL |
-| Last Auto-Synced (UTC) | `2026-12-01 15:20 UTC` |
+| Last Auto-Synced (UTC) | `2026-12-02 20:47 UTC` |
 <!-- END_SECTION:stats -->
 
 ### 📦 Featured & Recently Updated Repositories
 <!-- START_SECTION:repos -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | :-: | :--- |
+| [Learning-Decker](https://github.com/swthakare0126/Learning-Decker) | No description provided. | `—` | ⭐ 0 | `2026-12-02` |
 | [network-infrastructure-terraform](https://github.com/swthakare0126/network-infrastructure-terraform) | Azure infrastructure using Terraform — Resource Groups, Storage Accounts, VNets, Subnet... | `HCL` | ⭐ 0 | `2026-09-07` |
 | [CSV-Format-RG](https://github.com/swthakare0126/CSV-Format-RG) | No description provided. | `HCL` | ⭐ 0 | `2026-08-31` |
 | [azure-landing-zone-terraform](https://github.com/swthakare0126/azure-landing-zone-terraform) | Terraform-based Azure infrastructure project implementing networking, virtual machines,... | `HCL` | ⭐ 0 | `2026-08-31` |
