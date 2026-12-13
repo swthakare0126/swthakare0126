@@ -267,19 +267,18 @@ flowchart LR
 <!-- START_SECTION:stats -->
 | Metric | Value |
 | :--- | :--- |
-| Public Repositories | **8** |
+| Public Repositories | **7** |
 | Total Stars Earned | **0** |
 | Followers | **0** |
 | Top Languages | HCL |
-| Last Auto-Synced (UTC) | `2026-12-12 14:20 UTC` |
+| Last Auto-Synced (UTC) | `2026-12-13 12:26 UTC` |
 <!-- END_SECTION:stats -->
 
 ### 📦 Featured & Recently Updated Repositories
 <!-- START_SECTION:repos -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | :-: | :--- |
-| [again_12_12](https://github.com/swthakare0126/again_12_12) | No description provided. | `HCL` | ⭐ 0 | `2026-12-11` |
-| [Learning-Decker](https://github.com/swthakare0126/Learning-Decker) | No description provided. | `—` | ⭐ 0 | `2026-12-02` |
+| [again_12_12](https://github.com/swthakare0126/again_12_12) | No description provided. | `HCL` | ⭐ 0 | `2026-12-12` |
 | [network-infrastructure-terraform](https://github.com/swthakare0126/network-infrastructure-terraform) | Azure infrastructure using Terraform — Resource Groups, Storage Accounts, VNets, Subnet... | `HCL` | ⭐ 0 | `2026-09-07` |
 | [CSV-Format-RG](https://github.com/swthakare0126/CSV-Format-RG) | No description provided. | `HCL` | ⭐ 0 | `2026-08-31` |
 | [azure-landing-zone-terraform](https://github.com/swthakare0126/azure-landing-zone-terraform) | Terraform-based Azure infrastructure project implementing networking, virtual machines,... | `HCL` | ⭐ 0 | `2026-08-31` |
@@ -288,11 +287,11 @@ flowchart LR
 
 ### 🔄 Recent GitHub Activity
 <!-- START_SECTION:activity -->
-- `2026-12-11` — Created `main` (branch) in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
-- `2026-12-11` — Pushed updates to `main` in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
-- `2026-12-02` — Created `main` (branch) in [swthakare0126/Learning-Decker](https://github.com/swthakare0126/Learning-Decker)
-- `2026-11-24` — Pushed updates to `main` in [swthakare0126/swthakare0126](https://github.com/swthakare0126/swthakare0126)
-- `2026-11-24` — Pushed updates to `main` in [swthakare0126/swthakare0126](https://github.com/swthakare0126/swthakare0126)
+- `2026-12-12` — Created `feature/rg` (branch) in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
+- `2026-12-12` — Merged pull request PR in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
+- `2026-12-12` — Opened pull request PR in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
+- `2026-12-12` — Merged pull request PR in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
+- `2026-12-12` — Opened pull request PR in [swthakare0126/again_12_12](https://github.com/swthakare0126/again_12_12)
 <!-- END_SECTION:activity -->
 
 ---
